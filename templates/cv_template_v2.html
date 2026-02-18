@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CV {{ name }}</title>
+    <style>
+        @page { size: A4; margin: 4mm; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: Arial, sans-serif; font-size: 10px; line-height: 1.35; color: #1f2937; width: 202mm; height: 289mm; }
+        .header { background: #1e3a8a; color: white; padding: 10px 15px; display: flex; justify-content: space-between; align-items: center; }
+        .header h1 { font-size: 24px; font-weight: bold; }
+        .header h2 { font-size: 14px; font-weight: normal; opacity: 0.9; }
+        .header-contact { font-size: 10px; text-align: right; }
+        .cols { display: flex; height: 256mm; }
+        .col1 { width: 42%; background: #f8fafc; padding: 8px 10px; }
+        .col2 { width: 58%; padding: 8px 12px; }
+        h3 { font-size: 12px; font-weight: bold; text-transform: uppercase; color: #1e3a8a; margin: 10px 0 6px 0; border-bottom: 2px solid #1e3a8a; }
+        .skill-group { margin-bottom: 8px; }
+        .skill-group-title { font-weight: bold; font-size: 11px; color: #1e3a8a; }
+        .skill-group-items { font-size: 10px; color: #4b5563; }
+        .cert-badge { display: inline-block; padding: 3px 8px; margin: 3px 4px 3px 0; background: #dbeafe; color: #1e40af; font-size: 9px; border-radius: 12px; }
+        .lang-item { font-size: 10px; margin-bottom: 4px; }
+        .availability { background: #059669; color: white; padding: 8px; text-align: center; font-size: 11px; font-weight: bold; border-radius: 4px; margin-top: 6px; }
+        .profile-text { font-size: 11px; text-align: justify; margin-bottom: 10px; }
+        .exp-item { margin-bottom: 12px; padding-left: 10px; border-left: 3px solid #e5e7eb; }
+        .exp-title { font-weight: bold; font-size: 12px; }
+        .exp-subtitle { font-size: 10px; color: #6b7280; margin-bottom: 4px; }
+        .exp-achievements { margin-left: 14px; font-size: 10px; }
+        .exp-achievements li { margin-bottom: 3px; }
+        .project-item { background: #f8fafc; padding: 6px 10px; margin-bottom: 8px; border-radius: 4px; border-left: 4px solid #3b82f6; }
+        .project-title { font-weight: bold; font-size: 11px; }
+        .project-tech { font-size: 10px; color: #1e40af; font-weight: 500; margin: 4px 0; }
+        .project-desc { font-size: 10px; color: #6b7280; }
+        .edu-item { margin-bottom: 8px; }
+        .edu-title { font-weight: bold; font-size: 11px; }
+        .edu-school { font-size: 10px; color: #6b7280; }
+        .why-me { background: #eff6ff; padding: 8px; border-left: 4px solid #3b82f6; border-radius: 0 4px 4px 0; }
+        .why-me li { font-size: 10px; color: #1f2937; margin-bottom: 4px; }
+        .soft-skill { font-size: 10px; color: #4b5563; margin-bottom: 5px; padding-left: 12px; position: relative; }
+        .soft-skill:before { content: "•"; position: absolute; left: 0; color: #3b82f6; font-weight: bold; }
+        .section-text { font-size: 10px; color: #6b7280; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div>
+            <h1>{{ name|upper }}</h1>
+            <h2>{{ title }}</h2>
+        </div>
+        <div class="header-contact">{{ location }} | {{ email }}<br>{{ phone }}<br>{% if linkedin %}{{ linkedin }}{% endif %}{% if github %} | {{ github }}{% endif %}</div>
+    </header>
+    
+    <div class="cols">
+        <!-- COLONNE GAUCHE: Competences (42%) -->
+        <div class="col1">
+            <h3>Competences</h3>
+            {% for group in skill_groups %}
+            <div class="skill-group">
+                <div class="skill-group-title">{{ group.name }}</div>
+                <div class="skill-group-items">{{ group.skills|join(', ') }}</div>
+            </div>
+            {% endfor %}
+            
+            <h3>Certifications</h3>
+            <div style="font-size:10px;font-weight:600;color:#10b981;margin-bottom:5px;">OBTENUES</div>
+            {% for cert in certifications.obtained %}<span class="cert-badge">{{ cert }}</span>{% endfor %}
+            <div style="font-size:10px;font-weight:600;color:#f59e0b;margin:8px 0 5px 0;">EN COURS</div>
+            {% for cert in certifications.in_progress %}<span class="cert-badge">{{ cert }}</span>{% endfor %}
+            
+            <h3>Langues</h3>
+            {% for lang in languages %}<div class="lang-item"><b>{{ lang.language }}</b>: {{ lang.level }}</div>{% endfor %}
+            
+            <h3>Disponibilite</h3>
+            <div class="availability">IMMEDIATE</div>
+            <div style="font-size:10px;margin-top:6px;"><b>Contrat:</b> {{ availability.type }}</div>
+            <div style="font-size:10px;margin-top:3px;"><b>Lieux:</b> {{ availability.locations|join(', ') }}</div>
+            
+            <h3>Outils & Environnements</h3>
+            <div class="skill-group-items">
+                Git/GitHub, VS Code, PyCharm, Linux Ubuntu, Docker & Docker Compose, Kubernetes, GCP, Postman, DBeaver, Jupyter/Colab, AWS, Terraform
+            </div>
+            
+            <h3>Methodologies</h3>
+            <div class="soft-skill">Agile/Scrum</div>
+            <div class="soft-skill">Test-Driven Development (TDD)</div>
+            <div class="soft-skill">Documentation technique</div>
+            <div class="soft-skill">Code review</div>
+            <div class="soft-skill">CI/CD pipelines</div>
+            <div class="soft-skill">Architecture microservices</div>
+            
+            <h3>Centre d'interets</h3>
+            <div class="soft-skill">Open Source</div>
+            <div class="soft-skill">Veille technologique</div>
+            <div class="soft-skill">Side Projects (Rust, Python)</div>
+            <div class="soft-skill">Communauté Tech</div>
+            <div class="soft-skill">Machine Learning/IA</div>
+            
+            <h3>Qualites personnelles</h3>
+            <div class="soft-skill">Autonomie & proactivité</div>
+            <div class="soft-skill">Apprentissage rapide</div>
+            <div class="soft-skill">Résolution de problèmes</div>
+            <div class="soft-skill">Communication technique</div>
+            <div class="soft-skill">Travail en équipe</div>
+        </div>
+        
+        <!-- COLONNE DROITE: Profil + Exp + Projets + Formation (58%) -->
+        <div class="col2">
+            <h3>Profil</h3>
+            <p class="profile-text">{{ profile_text }}</p>
+            
+            <h3>Experience Professionnelle</h3>
+            {% for exp in experience %}
+            <div class="exp-item">
+                <div class="exp-title">{{ exp.title }}</div>
+                <div class="exp-subtitle">{{ exp.company }} | {{ exp.duration }}{% if exp.location %} | {{ exp.location }}{% endif %}</div>
+                <ul class="exp-achievements">{% for a in exp.achievements %}<li>{{ a }}</li>{% endfor %}</ul>
+            </div>
+            {% endfor %}
+            
+            <h3>Projets Techniques</h3>
+            {% for project in projects %}
+            <div class="project-item">
+                <div class="project-title">{{ project.title }}</div>
+                <div class="project-tech">{{ project.tech }}</div>
+                {% if project.impact %}<div style="font-size:10px;color:#10b981;font-weight:600;margin:4px 0;">{{ project.impact }}</div>{% endif %}
+                <div class="project-desc">{{ project.description }}</div>
+            </div>
+            {% endfor %}
+            
+            <h3>Formation</h3>
+            {% for edu in education %}
+            <div class="edu-item">
+                <div class="edu-title">{{ edu.degree }}</div>
+                <div class="edu-school">{{ edu.school }} | {{ edu.year }}</div>
+                {% if edu.focus %}<div style="font-size:9px;color:#9ca3af;font-style:italic;">{{ edu.focus }}</div>{% endif %}
+            </div>
+            {% endfor %}
+            
+            <h3>Pourquoi moi ?</h3>
+            <div class="why-me">
+                <ul>{% for why in why_me %}<li>{{ why }}</li>{% endfor %}</ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

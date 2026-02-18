@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CV Paul Fils Rasolo - Développeur Python Odoo</title>
+    <style>
+        @page { size: A4; margin: 0; }
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        :root {
+            --primary-color: #0f172a;
+            --secondary-color: #3b82f6;
+            --accent-color: #06b6d4;
+            --bg-color: #ffffff;
+            --light-bg: #f8fafc;
+            --border-color: #e2e8f0;
+            --text-muted: #64748b;
+            --gradient-start: #3b82f6;
+            --gradient-end: #06b6d4;
+        }
+        
+        * { 
+            box-sizing: border-box; 
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+            color: var(--primary-color);
+            background-color: var(--bg-color);
+            line-height: 1.2;
+            font-size: 6.5px;
+            width: 210mm;
+            height: 297mm;
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--gradient-start) 0%, var(--gradient-end) 100%);
+            color: white;
+            padding: 8px 15px 6px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 350px;
+            height: 350px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+        }
+        
+        header h1 {
+            margin: 0 0 2px 0;
+            font-size: 17px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        header h2 {
+            margin: 0 0 5px 0;
+            font-size: 9px;
+            font-weight: 400;
+            opacity: 0.95;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            font-size: 6px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 3px;
+        }
+        
+        .contact-item::before {
+            content: '•';
+            font-size: 8px;
+            opacity: 0.7;
+        }
+        
+        .contact-item:first-child::before {
+            content: '';
+        }
+        
+        .container {
+            display: flex;
+            gap: 10px;
+            padding: 8px 15px 10px;
+            height: calc(297mm - 60px);
+        }
+        
+        .left-column {
+            width: 30%;
+            background: var(--light-bg);
+            padding: 8px 9px;
+            border-radius: 8px;
+            height: fit-content;
+        }
+        
+        .right-column {
+            width: 70%;
+        }
+        
+        h3 {
+            color: var(--secondary-color);
+            font-size: 8px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            margin: 0 0 5px 0;
+            padding-bottom: 3px;
+            border-bottom: 1.5px solid var(--secondary-color);
+            position: relative;
+        }
+        
+        h3::after {
+            content: '';
+            position: absolute;
+            bottom: -1.5px;
+            left: 0;
+            width: 20px;
+            height: 1.5px;
+            background: var(--accent-color);
+        }
+        
+        .section {
+            margin-bottom: 8px;
+        }
+        
+        .skill-card {
+            background: white;
+            padding: 4px 6px;
+            margin-bottom: 3px;
+            border-radius: 5px;
+            border-left: 2px solid var(--secondary-color);
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+        }
+        
+        .skill-title {
+            font-weight: 600;
+            font-size: 6.5px;
+            color: var(--primary-color);
+            margin-bottom: 1px;
+        }
+        
+        .skill-items {
+            font-size: 6px;
+            color: var(--text-muted);
+            line-height: 1.25;
+        }
+        
+        .experience-item {
+            position: relative;
+            padding-left: 12px;
+            margin-bottom: 6px;
+            border-left: 1.5px solid var(--border-color);
+        }
+        
+        .experience-item::before {
+            content: '';
+            position: absolute;
+            left: -4px;
+            top: 2px;
+            width: 6px;
+            height: 6px;
+            background: var(--secondary-color);
+            border-radius: 50%;
+            border: 1.5px solid white;
+            box-shadow: 0 0 0 1px var(--secondary-color);
+        }
+        
+        .item-title {
+            font-weight: 600;
+            font-size: 7.5px;
+            color: var(--primary-color);
+            margin-bottom: 1px;
+        }
+        
+        .item-subtitle {
+            font-size: 6px;
+            color: var(--text-muted);
+            margin-bottom: 2px;
+            font-style: italic;
+        }
+        
+        .experience-item ul {
+            padding-left: 10px;
+            margin: 2px 0 0 0;
+        }
+        
+        .experience-item li {
+            margin-bottom: 2px;
+            font-size: 6.5px;
+            line-height: 1.3;
+            color: var(--primary-color);
+        }
+        
+        .formation-card {
+            background: var(--light-bg);
+            padding: 5px 7px;
+            margin-bottom: 4px;
+            border-radius: 6px;
+            border-left: 2px solid var(--accent-color);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .formation-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.05) 0%, rgba(6, 182, 212, 0.05) 100%);
+            border-radius: 0 0 0 100%;
+        }
+        
+        .formation-title {
+            font-weight: 600;
+            font-size: 7px;
+            color: var(--primary-color);
+            margin-bottom: 1px;
+        }
+        
+        .formation-period {
+            font-size: 6px;
+            color: var(--secondary-color);
+            font-weight: 500;
+            margin-bottom: 2px;
+        }
+        
+        .formation-details {
+            font-size: 5.5px;
+            color: var(--text-muted);
+            line-height: 1.3;
+        }
+        
+        .project-card {
+            background: white;
+            padding: 4px 6px;
+            margin-bottom: 4px;
+            border-radius: 6px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+        }
+        
+        .project-title {
+            font-weight: 600;
+            font-size: 7px;
+            color: var(--primary-color);
+            margin-bottom: 1px;
+        }
+        
+        .project-tech {
+            font-size: 5.5px;
+            color: var(--accent-color);
+            margin-bottom: 2px;
+            font-weight: 500;
+        }
+        
+        .project-card ul {
+            padding-left: 10px;
+            margin: 1px 0 0 0;
+        }
+        
+        .project-card li {
+            font-size: 6px;
+            line-height: 1.25;
+            margin-bottom: 1px;
+            color: var(--text-muted);
+        }
+        
+        .cert-badge {
+            display: inline-block;
+            padding: 2px 5px;
+            margin: 1px 2px 1px 0;
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(6, 182, 212, 0.1) 100%);
+            color: var(--secondary-color);
+            border-radius: 12px;
+            font-size: 5.5px;
+            font-weight: 500;
+            border: 1px solid rgba(59, 130, 246, 0.2);
+        }
+        
+        .cert-section {
+            margin-bottom: 5px;
+        }
+        
+        .cert-category {
+            font-weight: 600;
+            font-size: 6.5px;
+            margin-bottom: 2px;
+            color: var(--primary-color);
+        }
+        
+        .cert-category.obtained {
+            color: #10b981;
+        }
+        
+        .cert-category.inprogress {
+            color: #f59e0b;
+        }
+        
+        .profil-box {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.05) 0%, rgba(6, 182, 212, 0.05) 100%);
+            padding: 7px;
+            border-radius: 8px;
+            border-left: 2px solid var(--secondary-color);
+            margin-bottom: 8px;
+        }
+        
+        .profil-text {
+            font-size: 6.5px;
+            line-height: 1.35;
+            color: var(--primary-color);
+            margin: 0;
+        }
+        
+        .soft-skill-item {
+            padding: 3px 5px;
+            margin-bottom: 2px;
+            background: white;
+            border-radius: 4px;
+            font-size: 6px;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        
+        .soft-skill-item::before {
+            content: '✓';
+            color: var(--accent-color);
+            font-weight: 700;
+            font-size: 7px;
+        }
+        
+        .availability-badge {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: white;
+            padding: 5px 7px;
+            border-radius: 6px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 6.5px;
+            box-shadow: 0 2px 4px rgba(16, 185, 129, 0.2);
+        }
+        
+        .language-item {
+            margin-bottom: 4px;
+        }
+        
+        .language-name {
+            font-size: 6px;
+            font-weight: 600;
+            margin-bottom: 1px;
+            color: var(--primary-color);
+        }
+        
+        .language-level {
+            font-size: 5.5px;
+            color: var(--text-muted);
+            margin-bottom: 2px;
+        }
+        
+        .language-bar {
+            height: 2.5px;
+            background: rgba(59, 130, 246, 0.1);
+            border-radius: 2px;
+            overflow: hidden;
+        }
+        
+        .language-progress {
+            height: 100%;
+            background: linear-gradient(90deg, var(--secondary-color) 0%, var(--accent-color) 100%);
+            border-radius: 2px;
+        }
+        
+        .expertise-list {
+            padding-left: 0;
+            list-style: none;
+            margin: 0;
+        }
+        
+        .expertise-list li {
+            padding: 3px 6px;
+            margin-bottom: 3px;
+            background: var(--light-bg);
+            border-radius: 5px;
+            border-left: 2px solid var(--accent-color);
+            font-size: 6.5px;
+            line-height: 1.3;
+        }
+        
+        strong {
+            color: var(--secondary-color);
+            font-weight: 600;
+        }
+        
+        @media print {
+            body {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>PAUL FILS RASOLO</h1>
+        <h2>Développeur Python & Odoo — Backend & Systèmes ERP</h2>
+        <div class="contact-info">
+            <div class="contact-item">📍 Antananarivo, Madagascar</div>
+            <div class="contact-item">✉ <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="c9afa0a5baa4aca4b9a1a0ba89aea4a8a0a5e7aaa6a4">[email&#160;protected]</a></div>
+            <div class="contact-item">📱 +261 34 22 886 81</div>
+            <div class="contact-item">💼 linkedin.com/in/paul-fils-rasolo</div>
+            <div class="contact-item">🔗 github.com/memphisfils</div>
+            <div class="contact-item">🌐 portfolio-paul-fils.vercel.app</div>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- COLONNE GAUCHE -->
+        <div class="left-column">
+            <section class="section">
+                <h3>Compétences Techniques</h3>
+                
+                <div class="skill-card">
+                    <div class="skill-title">Python & Frameworks</div>
+                    <div class="skill-items">Python 3.x (expert) • FastAPI • Flask • Django • async/await • OOP</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-title">Odoo & ERP</div>
+                    <div class="skill-items">Architecture Odoo • Modules custom • PostgreSQL • XML views • Workflows</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-title">Bases de Données</div>
+                    <div class="skill-items">PostgreSQL (expert) • MySQL • MongoDB • SQLAlchemy • Optimisation</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-title">Linux & Serveurs</div>
+                    <div class="skill-items">Ubuntu/Debian • Bash • SSH • Nginx • Apache • Server management</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-title">Frontend & APIs</div>
+                    <div class="skill-items">JavaScript • Vue.js • React • REST APIs • JSON • HTML/CSS</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-title">DevOps & Outils</div>
+                    <div class="skill-items">Docker • Git/GitHub • CI/CD • Postman • pytest • Monitoring</div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h3>Soft Skills</h3>
+                <div class="soft-skill-item">Autonomie & apprentissage rapide</div>
+                <div class="soft-skill-item">Résolution problèmes complexes</div>
+                <div class="soft-skill-item">Code propre & maintenable</div>
+                <div class="soft-skill-item">Documentation rigoureuse</div>
+                <div class="soft-skill-item">Travail d'équipe</div>
+            </section>
+
+            <section class="section">
+                <h3>Certifications</h3>
+                <div class="cert-section">
+                    <div class="cert-category obtained">✓ Obtenues</div>
+                    <div class="cert-badge">ML Specialization</div>
+                    <div class="cert-badge">Google Data Analytics</div>
+                </div>
+                <div class="cert-section">
+                    <div class="cert-category inprogress">⏳ En cours</div>
+                    <div class="cert-badge">Deep Learning</div>
+                    <div class="cert-badge">Docker & K8s</div>
+                    <div class="cert-badge">MLOps</div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h3>Langues</h3>
+                <div class="language-item">
+                    <div class="language-name">🇫🇷 Français</div>
+                    <div class="language-level">Courant professionnel</div>
+                    <div class="language-bar">
+                        <div class="language-progress" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="language-item">
+                    <div class="language-name">🇬🇧 Anglais</div>
+                    <div class="language-level">Technique avancé</div>
+                    <div class="language-bar">
+                        <div class="language-progress" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="language-item">
+                    <div class="language-name">🇲🇬 Malagasy</div>
+                    <div class="language-level">Langue maternelle</div>
+                    <div class="language-bar">
+                        <div class="language-progress" style="width: 100%;"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h3>Disponibilité</h3>
+                <div class="availability-badge">
+                    ✓ IMMÉDIATE<br>CDI<br>Antananarivo / Nosy Be
+                </div>
+            </section>
+        </div>
+
+        <!-- COLONNE DROITE -->
+        <div class="right-column">
+            <section class="section">
+                <h3>Profil</h3>
+                <div class="profil-box">
+                    <p class="profil-text">
+                        <strong>Développeur Python expert</strong> avec <strong>3+ ans d'expérience</strong> en développement backend, APIs REST et architectures data-driven. Solide maîtrise de <strong>Python 3.x (FastAPI, Flask)</strong>, <strong>PostgreSQL</strong> et environnements <strong>Linux</strong>. Expérience en développement de modules métier complexes, gestion de bases de données relationnelles et déploiement d'applications scalables. Capacité d'adaptation rapide aux frameworks ERP comme <strong>Odoo</strong> grâce à une expertise Python/PostgreSQL confirmée. Autonome, rigoureux et orienté qualité du code.
+                    </p>
+                </div>
+            </section>
+
+            <section class="section">
+                <h3>Expériences Professionnelles</h3>
+                
+                <div class="experience-item">
+                    <div class="item-title">Développeur Full-Stack Python | Freelance</div>
+                    <div class="item-subtitle">Juin 2024 – Présent | Mission Consultant (août 2025) | Remote</div>
+                    <ul>
+                        <li><strong>Backend Python :</strong> 8+ APIs RESTful FastAPI, authentification JWT, documentation OpenAPI — architecture modulaire.</li>
+                        <li><strong>PostgreSQL :</strong> Modélisation complexe, optimisation requêtes (indexing), migrations SQLAlchemy — millions de lignes haute performance.</li>
+                        <li><strong>Business logic :</strong> Règles métier complexes, workflows automatisés, validation Pydantic — DDD architecture.</li>
+                        <li><strong>Linux & déploiement :</strong> Configuration Ubuntu, Bash, Docker, CI/CD GitHub Actions — disponibilité 99.5%.</li>
+                        <li><strong>Code quality :</strong> Tests pytest, code review, documentation, logging structuré — amélioration 80% métriques.</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="item-title">Développeur Full-Stack | Commune Urbaine Fianarantsoa</div>
+                    <div class="item-subtitle">Jan 2023 – Juin 2023 | Stage</div>
+                    <ul>
+                        <li><strong>Application complète :</strong> Backend Laravel 9 API + frontend Vue.js 3 pour gestion 50+ bornes fontaines.</li>
+                        <li><strong>MySQL :</strong> Schéma normalisé, requêtes optimisées, reporting temps réel — réduction latence 65%.</li>
+                        <li><strong>Impact :</strong> Migration 100% papier → numérique, réduction 60% temps saisie.</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="item-title">Développeur Junior | Media Pixel Fianarantsoa</div>
+                    <div class="item-subtitle">Déc 2021 – Mars 2022</div>
+                    <ul>
+                        <li>Application web gestion commandes impression avec workflow tracking statuts temps réel.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section">
+                <h3>Projets Techniques — Python & Backend</h3>
+                
+                <div class="project-card">
+                    <div class="project-title">Pipeline ETL Python — ML Financial Analytics</div>
+                    <div class="project-tech">Python | pandas | PostgreSQL | FastAPI | XGBoost | Impact: -35% temps analyse</div>
+                    <ul>
+                        <li>Pipeline ETL Python agrégation multi-sources avec PostgreSQL — 5M+ lignes quotidiennes.</li>
+                        <li>API FastAPI avec endpoints filtrage, pagination, caching Redis — documentation Swagger complète.</li>
+                    </ul>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-title">Marketplace Backend — SkillSwap</div>
+                    <div class="project-tech">Node.js | PostgreSQL | Stripe | Docker | Scale: 1000+ utilisateurs</div>
+                    <ul>
+                        <li>Backend Node.js/Express RESTful pour marketplace — contrats, paiements Stripe, notifications temps réel.</li>
+                        <li>PostgreSQL optimisé (requêtes complexes, transactions ACID), JWT robuste — 99.2% disponibilité.</li>
+                    </ul>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-title">Bot Trading Algorithmique — FlashBot Forex</div>
+                    <div class="project-tech">Python | pandas | React | SQLite | Métriques: Sharpe ratio 1.2</div>
+                    <ul>
+                        <li>Backend Python multi-stratégies (RSI, VWAP, Fibonacci) avec backtesting 6 mois — API REST, dashboard React.</li>
+                    </ul>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-title">Système Recommandation ML — e-learning</div>
+                    <div class="project-tech">Python | scikit-learn | Flask | Firebase</div>
+                    <ul>
+                        <li>Backend Python avec algorithme recommandation personnalisé (collaborative + content-based) — API Flask temps réel.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section">
+                <h3>Formation Académique</h3>
+                
+                <div class="formation-card">
+                    <div class="formation-title">Master 2 - Modélisation et Ingénierie Informatique</div>
+                    <div class="formation-period">2024 - 2025</div>
+                    <div class="formation-details">
+                        Université de Fianarantsoa - EMIT | <strong>Focus :</strong> Architecture logicielle, Bases de données, Systèmes distribués
+                    </div>
+                </div>
+
+                <div class="formation-card">
+                    <div class="formation-title">Master 1 - Modélisation et Ingénierie Informatique</div>
+                    <div class="formation-period">2023 - 2024</div>
+                    <div class="formation-details">
+                        Université de Fianarantsoa - EMIT | <strong>Focus :</strong> Data Engineering, Python avancé, APIs REST
+                    </div>
+                </div>
+
+                <div class="formation-card">
+                    <div class="formation-title">Licence - Développement d'Applications</div>
+                    <div class="formation-period">2022 - 2023</div>
+                    <div class="formation-details">
+                        Université de Fianarantsoa - EMIT
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h3>Expertise Clés pour Développement Odoo</h3>
+                <ul class="expertise-list">
+                    <li><strong>Python expert :</strong> 3+ ans production (FastAPI, Flask, OOP) — transfert compétences immédiat vers Odoo.</li>
+                    <li><strong>PostgreSQL maîtrisé :</strong> Modélisation complexe, optimisation — expertise directement applicable (Odoo = PostgreSQL).</li>
+                    <li><strong>Logique métier :</strong> Règles business complexes, workflows automatisés — compétences clés modules Odoo.</li>
+                    <li><strong>Linux & déploiement :</strong> Configuration Ubuntu, Bash, Docker, CI/CD — environnement production Odoo maîtrisé.</li>
+                </ul>
+            </section>
+        </div>
+    </div>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>

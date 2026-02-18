@@ -1,0 +1,29 @@
+{
+  "filtered_at": "2026-02-16T23:54:36.826240",
+  "total_filtered": 1,
+  "min_score": 40.0,
+  "max_score": 40.0,
+  "jobs": [
+    {
+      "job_id": "185356",
+      "title": "Technico-commercial Moto",
+      "company": "LECOFRUIT",
+      "contract_type": "CDI",
+      "sector": "N/A",
+      "location": "Antananarivo",
+      "date_posted": "2026-02-16",
+      "deadline": null,
+      "url": "https://www.portaljob-madagascar.com/emploi/view/ct-motors84-technico-commercial-moto185356",
+      "is_urgent": false,
+      "description": "",
+      "scraped_from_page": 1,
+      "score": 40.0,
+      "score_details": [
+        "Skills: 0/17 matched (+0.0)",
+        "Location: Match (+20)",
+        "Contract: cdi match (+20)"
+      ],
+      "strict_match": true
+    }
+  ]
+}

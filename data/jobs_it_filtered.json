@@ -1,0 +1,637 @@
+{
+  "filtered_at": "2026-02-18T00:04:51.285331",
+  "filter_criteria": "IT/Web sector - min_score 20",
+  "total_filtered": 15,
+  "jobs": [
+    {
+      "job_id": "185163",
+      "title": "DEVELOPPEUR(E) Back-end Java",
+      "company": "N/A",
+      "contract_type": "N/A",
+      "sector": "N/A",
+      "location": "Antananarivo",
+      "date_posted": "2026-02-18",
+      "deadline": null,
+      "url": "https://www.portaljob-madagascar.com/emploi/view/offshore-value-developpeur-e-back-end-java185163",
+      "is_urgent": true,
+      "description": "",
+      "scraped_from_page": 5,
+      "it_score": 100.0,
+      "it_keywords": {
+        "developpeur": {
+          "count": 1,
+          "points": 50,
+          "type": "primary"
+        },
+        "back-end": {
+          "count": 1,
+          "points": 50,
+          "type": "primary"
+        },
+        "java": {
+          "count": 1,
+          "points": 15,
+          "type": "secondary"
+        }
+      },
+      "it_keywords_count": 3,
+      "it_analysis": {
+        "is_it_job": true,
+        "score": 100.0,
+        "keywords": {
+          "developpeur": {
+            "count": 1,
+            "points": 50,
+            "type": "primary"
+          },
+          "back-end": {
+            "count": 1,
+            "points": 50,
+            "type": "primary"
+          },
+          "java": {
+            "count": 1,
+            "points": 15,
+            "type": "secondary"
+          }
+        },
+        "keywords_count": 3,
+        "title_score": 100,
+        "description_score": 0,
+        "sector_match": false
+      }
+    },
+    {
+      "job_id": "185544",
+      "title": "TECHNICIEN SYSTÈME & RÉSEAU SUPPORT (EXPLOITATION & DÉPLOIEMENT) (H/F)",
+      "company": "N/A",
+      "contract_type": "N/A",
+      "sector": "N/A",
+      "location": "Antananarivo",
+      "date_posted": "2026-02-18",
+      "deadline": null,
+      "url": "https://www.portaljob-madagascar.com/emploi/view/quantumex-madagascar-sarlu-technicien-systeme-reseau-support-exploitation-deploiement-h-f185544",
+      "is_urgent": false,
+      "description": "",
+      "scraped_from_page": 10,
+      "it_score": 100.0,
+      "it_keywords": {
+        "support": {
+          "count": 1,
+          "points": 35,
+          "type": "primary"
+        },
+        "systeme": {
+          "count": 1,
+          "points": 35,
+          "type": "primary"
+        },
+        "reseau": {
+          "count": 1,
+          "points": 40,
+          "type": "primary"
+        }
+      },
+      "it_keywords_count": 3,
+      "it_analysis": {
+        "is_it_job": true,
+        "score": 100.0,
+        "keywords": {
+          "support": {
+            "count": 1,
+            "points": 35,
+            "type": "primary"
+          },
+          "systeme": {
+            "count": 1,
+            "points": 35,
+            "type": "primary"
+          },
+          "reseau": {
+            "count": 1,
+            "points": 40,
+            "type": "primary"
+          }
+        },
+        "keywords_count": 3,
+        "title_score": 100,
+        "description_score": 0,
+        "sector_match": false
+      }
+    },
+    {
+      "job_id": "185639",
+      "title": "SUPPORT INFORMATIQUE – NIVEAU 1 - REF 09-26/PJ",
+      "company": "N/A",
+      "contract_type": "N/A",
+      "sector": "N/A",
+      "location": "Antananarivo",
+      "date_posted": "2026-02-18",
+      "deadline": null,
+      "url": "https://www.portaljob-madagascar.com/emploi/view/ingenosya-madagascar-support-informatique-a-niveau-1-ref-09-26-pj185639",
+      "is_urgent": true,
+      "description": "",
+      "scraped_from_page": 2,
+      "it_score": 80.0,
+      "it_keywords": {
+        "informatique": {
+          "count": 1,
+          "points": 45,
+          "type": "primary"
+        },
+        "support": {
+          "count": 1,
+          "points": 35,
+          "type": "primary"
+        }
+      },
+      "it_keywords_count": 2,
+      "it_analysis": {
+        "is_it_job": true,
+        "score": 80.0,
+        "keywords": {
+          "informatique": {
+            "count": 1,
+            "points": 45,
+            "type": "primary"
+          },
+          "support": {
+            "count": 1,
+            "points": 35,
+            "type": "primary"
+          }
+        },
+        "keywords_count": 2,
+        "title_score": 80,
+        "description_score": 0,
+        "sector_match": false
+      }
+    },
+    {
+      "job_id": "185629",
+      "title": "STAGIAIRE EN DEVELOPPEMENT D’APPLICATION WEB -réf:STG_AppliWeb",
+      "company": "N/A",
+      "contract_type": "N/A",
+      "sector": "N/A",
+      "location": "Antananarivo",
+      "date_posted": "2026-02-18",
+      "deadline": null,
+      "url": "https://www.portaljob-madagascar.com/emploi/view/bondy-stagiaire-en-developpement-da-application-web-ra-f-stg-appliweb185629",
+      "is_urgent": true,
+      "description": "",
+      "scraped_from_page": 3,
+      "it_score": 75.0,
+      "it_keywords": {
+        "web": {
+          "count": 1,
+          "points": 40,
+          "type": "primary"
+        },
+        "application": {
+          "count": 1,
+          "points": 35,
+          "type": "primary"
+        }
+      },
+      "it_keywords_count": 2,
+      "it_analysis": {
+        "is_it_job": true,
+        "score": 75.0,
+        "keywords": {
+          "web": {
+            "count": 1,
+            "points": 40,
+            "type": "primary"
+          },
+          "application": {
+            "count": 1,
+            "points": 35,
+            "type": "primary"
+          }
+        },
+        "keywords_count": 2,
+        "title_score": 75,
+        "description_score": 0,
+        "sector_match": false
+      }
+    },
+    {
+      "job_id": "185527",
+      "title": "DEVELOPPEUR-réf:NOSY BE / TANA",
+      "company": "N/A",
+      "contract_type": "N/A",
+      "sector": "N/A",
+      "location": "Antananarivo",
+      "date_posted": "2026-02-18",
+      "deadline": null,
+      "url": "https://www.portaljob-madagascar.com/emploi/view/telweb-conseil-sarl-developpeur-ref-nosy-be-tana185527",
+      "is_urgent": false,
+      "description": "",
+      "scraped_from_page": 11,
+      "it_score": 50.0,
+      "it_keywords": {
+        "developpeur": {
+          "count": 1,
+          "points": 50,
+          "type": "primary"
+        }
+      },
+      "it_keywords_count": 1,
+      "it_analysis": {
+        "is_it_job": true,
+        "score": 50.0,
+        "keywords": {
+          "developpeur": {
+            "count": 1,
+            "points": 50,
+            "type": "primary"
+          }
+        },
+        "keywords_count": 1,
+        "title_score": 50,
+        "description_score": 0,
+        "sector_match": false
+      }
+    },
+    {
+      "job_id": "185649",
+      "title": "AIDE INGENIEUR ELECTRIQUE-réf:Projet/Elec02/2026",
+      "company": "N/A",
+      "contract_type": "N/A",
+      "sector": "N/A",
+      "location": "Antananarivo",
+      "date_posted": "2026-02-18",
+      "deadline": null,
+      "url": "https://www.portaljob-madagascar.com/emploi/view/loi-confection41-aide-ingenieur-electrique-ref-projet-elec02-2026185649",
+      "is_urgent": true,
+      "description": "",
+      "scraped_from_page": 1,
+      "it_score": 45.0,
+      "it_keywords": {
+        "ingenieur": {
+          "count": 1,
+          "points": 45,
+          "type": "primary"
+        }
+      },
+      "it_keywords_count": 1,
+      "it_analysis": {
+        "is_it_job": true,
+        "score": 45.0,
+        "keywords": {
+          "ingenieur": {
+            "count": 1,
+            "points": 45,
+            "type": "primary"
+          }
+        },
+        "keywords_count": 1,
+        "title_score": 45,
+        "description_score": 0,
+        "sector_match": false
+      }
+    },
+    {
+      "job_id": "185096",
+      "title": "Ingénieur en Électricité / Réseaux-réf:IGR",
+      "company": "N/A",
+      "contract_type": "N/A",
+      "sector": "N/A",
+      "location": "Antananarivo",
+      "date_posted": "2026-02-18",
+      "deadline": null,
+      "url": "https://www.portaljob-madagascar.com/emploi/view/smartsaha-ingenieur-en-electricite-reseaux-ref-igr185096",
+      "is_urgent": false,
+      "description": "",
+      "scraped_from_page": 1,
+      "it_score": 45.0,
+      "it_keywords": {
+        "ingenieur": {
+          "count": 1,
+          "points": 45,
+          "type": "primary"
+        }
+      },
+      "it_keywords_count": 1,
+      "it_analysis": {
+        "is_it_job": true,
+        "score": 45.0,
+        "keywords": {
+          "ingenieur": {
+            "count": 1,
+            "points": 45,
+            "type": "primary"
+          }
+        },
+        "keywords_count": 1,
+        "title_score": 45,
+        "description_score": 0,
+        "sector_match": false
+      }
+    },
+    {
+      "job_id": "185569",
+      "title": "Ingénieur Bureau d'Etude et de Chantier",
+      "company": "N/A",
+      "contract_type": "N/A",
+      "sector": "N/A",
+      "location": "Antananarivo",
+      "date_posted": "2026-02-18",
+      "deadline": null,
+      "url": "https://www.portaljob-madagascar.com/emploi/view/societe-immobiliere-l-eden-ingenieur-bureau-d-etude-et-de-chantier185569",
+      "is_urgent": false,
+      "description": "",
+      "scraped_from_page": 8,
+      "it_score": 45.0,
+      "it_keywords": {
+        "ingenieur": {
+          "count": 1,
+          "points": 45,
+          "type": "primary"
+        }
+      },
+      "it_keywords_count": 1,
+      "it_analysis": {
+        "is_it_job": true,
+        "score": 45.0,
+        "keywords": {
+          "ingenieur": {
+            "count": 1,
+            "points": 45,
+            "type": "primary"
+          }
+        },
+        "keywords_count": 1,
+        "title_score": 45,
+        "description_score": 0,
+        "sector_match": false
+      }
+    },
+    {
+      "job_id": "185547",
+      "title": "Stagiaire 6 mois - RH RECRUTEMENT & FORMATIONS-réf:STG DEV RH 3",
+      "company": "N/A",
+      "contract_type": "N/A",
+      "sector": "N/A",
+      "location": "Antananarivo",
+      "date_posted": "2026-02-18",
+      "deadline": null,
+      "url": "https://www.portaljob-madagascar.com/emploi/view/tamboho-exploitation-sarl-stagiaire-6-mois-rh-recrutement-formations-ref-stg-dev-rh-3185547",
+      "is_urgent": true,
+      "description": "",
+      "scraped_from_page": 10,
+      "it_score": 45.0,
+      "it_keywords": {
+        "dev ": {
+          "count": 1,
+          "points": 45,
+          "type": "primary"
+        }
+      },
+      "it_keywords_count": 1,
+      "it_analysis": {
+        "is_it_job": true,
+        "score": 45.0,
+        "keywords": {
+          "dev ": {
+            "count": 1,
+            "points": 45,
+            "type": "primary"
+          }
+        },
+        "keywords_count": 1,
+        "title_score": 45,
+        "description_score": 0,
+        "sector_match": false
+      }
+    },
+    {
+      "job_id": "185572",
+      "title": "Analyste Données Terrain & Cartographie (SIG)-réf:Analyste2026",
+      "company": "N/A",
+      "contract_type": "N/A",
+      "sector": "N/A",
+      "location": "Antananarivo",
+      "date_posted": "2026-02-18",
+      "deadline": null,
+      "url": "https://www.portaljob-madagascar.com/emploi/view/raffia-connection47-analyste-donnees-terrain-cartographie-sig-ref-analyste2026185572",
+      "is_urgent": true,
+      "description": "",
+      "scraped_from_page": 8,
+      "it_score": 40.0,
+      "it_keywords": {
+        "analyste": {
+          "count": 1,
+          "points": 40,
+          "type": "primary"
+        }
+      },
+      "it_keywords_count": 1,
+      "it_analysis": {
+        "is_it_job": true,
+        "score": 40.0,
+        "keywords": {
+          "analyste": {
+            "count": 1,
+            "points": 40,
+            "type": "primary"
+          }
+        },
+        "keywords_count": 1,
+        "title_score": 40,
+        "description_score": 0,
+        "sector_match": false
+      }
+    },
+    {
+      "job_id": "185546",
+      "title": "CHARGE MAINTENANCE -réf:CRM-FNR0226 Fianarantsoa",
+      "company": "N/A",
+      "contract_type": "N/A",
+      "sector": "N/A",
+      "location": "Antananarivo",
+      "date_posted": "2026-02-18",
+      "deadline": null,
+      "url": "https://www.portaljob-madagascar.com/emploi/view/anonyme-charge-maintenance-ref-crm-fnr0226-fianarantsoa185546",
+      "is_urgent": true,
+      "description": "",
+      "scraped_from_page": 10,
+      "it_score": 40.0,
+      "it_keywords": {
+        "crm": {
+          "count": 1,
+          "points": 40,
+          "type": "primary"
+        }
+      },
+      "it_keywords_count": 1,
+      "it_analysis": {
+        "is_it_job": true,
+        "score": 40.0,
+        "keywords": {
+          "crm": {
+            "count": 1,
+            "points": 40,
+            "type": "primary"
+          }
+        },
+        "keywords_count": 1,
+        "title_score": 40,
+        "description_score": 0,
+        "sector_match": false
+      }
+    },
+    {
+      "job_id": "185095",
+      "title": "Commercial & Support Utilisateur - Plateforme Audiovisuelle",
+      "company": "N/A",
+      "contract_type": "N/A",
+      "sector": "N/A",
+      "location": "Antananarivo",
+      "date_posted": "2026-02-18",
+      "deadline": null,
+      "url": "https://www.portaljob-madagascar.com/emploi/view/nuklear15-commercial-support-utilisateur-plateforme-audiovisuelle185095",
+      "is_urgent": true,
+      "description": "",
+      "scraped_from_page": 5,
+      "it_score": 35.0,
+      "it_keywords": {
+        "support": {
+          "count": 1,
+          "points": 35,
+          "type": "primary"
+        }
+      },
+      "it_keywords_count": 1,
+      "it_analysis": {
+        "is_it_job": true,
+        "score": 35.0,
+        "keywords": {
+          "support": {
+            "count": 1,
+            "points": 35,
+            "type": "primary"
+          }
+        },
+        "keywords_count": 1,
+        "title_score": 35,
+        "description_score": 0,
+        "sector_match": false
+      }
+    },
+    {
+      "job_id": "185578",
+      "title": "Customer Support Operationnel",
+      "company": "N/A",
+      "contract_type": "N/A",
+      "sector": "N/A",
+      "location": "Antananarivo",
+      "date_posted": "2026-02-18",
+      "deadline": null,
+      "url": "https://www.portaljob-madagascar.com/emploi/view/maasil-inc-customer-support-operationnel185578",
+      "is_urgent": true,
+      "description": "",
+      "scraped_from_page": 7,
+      "it_score": 35.0,
+      "it_keywords": {
+        "support": {
+          "count": 1,
+          "points": 35,
+          "type": "primary"
+        }
+      },
+      "it_keywords_count": 1,
+      "it_analysis": {
+        "is_it_job": true,
+        "score": 35.0,
+        "keywords": {
+          "support": {
+            "count": 1,
+            "points": 35,
+            "type": "primary"
+          }
+        },
+        "keywords_count": 1,
+        "title_score": 35,
+        "description_score": 0,
+        "sector_match": false
+      }
+    },
+    {
+      "job_id": "185536",
+      "title": "Operations Support & Administration Officer",
+      "company": "N/A",
+      "contract_type": "N/A",
+      "sector": "N/A",
+      "location": "Antananarivo",
+      "date_posted": "2026-02-18",
+      "deadline": null,
+      "url": "https://www.portaljob-madagascar.com/emploi/view/sgs-madagascar-sarl-operations-support-administration-officer185536",
+      "is_urgent": true,
+      "description": "",
+      "scraped_from_page": 10,
+      "it_score": 35.0,
+      "it_keywords": {
+        "support": {
+          "count": 1,
+          "points": 35,
+          "type": "primary"
+        }
+      },
+      "it_keywords_count": 1,
+      "it_analysis": {
+        "is_it_job": true,
+        "score": 35.0,
+        "keywords": {
+          "support": {
+            "count": 1,
+            "points": 35,
+            "type": "primary"
+          }
+        },
+        "keywords_count": 1,
+        "title_score": 35,
+        "description_score": 0,
+        "sector_match": false
+      }
+    },
+    {
+      "job_id": "185521",
+      "title": "TECHNICIEN SUPPORT IT",
+      "company": "N/A",
+      "contract_type": "N/A",
+      "sector": "N/A",
+      "location": "Antananarivo",
+      "date_posted": "2026-02-18",
+      "deadline": null,
+      "url": "https://www.portaljob-madagascar.com/emploi/view/valanotech-technicien-support-it185521",
+      "is_urgent": true,
+      "description": "",
+      "scraped_from_page": 11,
+      "it_score": 35.0,
+      "it_keywords": {
+        "support": {
+          "count": 1,
+          "points": 35,
+          "type": "primary"
+        }
+      },
+      "it_keywords_count": 1,
+      "it_analysis": {
+        "is_it_job": true,
+        "score": 35.0,
+        "keywords": {
+          "support": {
+            "count": 1,
+            "points": 35,
+            "type": "primary"
+          }
+        },
+        "keywords_count": 1,
+        "title_score": 35,
+        "description_score": 0,
+        "sector_match": false
+      }
+    }
+  ]
+}

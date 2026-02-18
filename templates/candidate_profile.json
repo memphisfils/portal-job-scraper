@@ -1,0 +1,167 @@
+{
+  "personal_info": {
+    "name": "Paul Fils Rasolo",
+    "email": "filsmemphis@gmail.com",
+    "phone": "+261 34 22 886 81",
+    "linkedin": "linkedin.com/in/paul-fils-rasolo",
+    "github": "github.com/memphis-arslo",
+    "portfolio": "portfolio-paul-fils.vercel.app",
+    "location": "Antananarivo, Madagascar"
+  },
+  "title": "MLOps Engineer | Full-Stack Developer",
+  "skills": {
+    "ml_data_science": ["Python", "TensorFlow", "scikit-learn", "XGBoost", "Pandas/NumPy", "Matplotlib", "Plotly", "PyTorch"],
+    "backend": ["Java", "Spring Boot", "Python", "FastAPI", "Flask", "Django", "Node.js/Express", "PHP/Laravel"],
+    "databases": ["PostgreSQL", "MySQL", "MongoDB", "SQLite", "Firebase"],
+    "devops": ["Docker", "Docker Compose", "Kubernetes", "GitHub Actions", "GCP", "AWS", "Terraform"],
+    "frontend": ["React 18/19", "Next.js 14-16", "TypeScript", "Vue.js 3", "Tailwind CSS", "Framer Motion"]
+  },
+  "years_experience": 3,
+  "preferred_locations": ["Antananarivo", "Remote", "Nosy Be"],
+  "preferred_contracts": ["CDI", "Freelance"],
+  "preferred_sectors": ["Informatique", "Web", "Tech"],
+  "education": [
+    {
+      "degree": "Master 2 - Modélisation et Ingénierie Informatique",
+      "school": "Université de Fianarantsoa - EMIT",
+      "year": "2025",
+      "focus": "Machine Learning, Systèmes Distribués, Architecture Logicielle"
+    },
+    {
+      "degree": "Master 1 - Modélisation et Ingénierie Informatique",
+      "school": "Université de Fianarantsoa - EMIT",
+      "year": "2024",
+      "focus": "Data Science, Ingénierie des données, Développement avancé"
+    },
+    {
+      "degree": "Licence - Développement d'Applications",
+      "school": "Université de Fianarantsoa - EMIT",
+      "year": "2023",
+      "focus": "Développement web et mobile"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Développeur Full-Stack & ML | Freelance",
+      "company": "Mission Consultant",
+      "duration": "Juin 2024 - Présent",
+      "type": "Freelance",
+      "location": "Remote",
+      "achievements": [
+        "Développement Backend Java/Spring Boot pour applications d'entreprise",
+        "API RESTful avec Spring Boot, authentification JWT, documentation OpenAPI",
+        "Architecture microservices avec Docker et Kubernetes",
+        "Optimisation performances et refactoring code legacy",
+        "Intégration continue avec GitHub Actions, déploiement GCP"
+      ]
+    },
+    {
+      "title": "Consultant en Qualité Logicielle",
+      "company": "Mission Consultant",
+      "duration": "Août 2025",
+      "type": "Freelance",
+      "location": "Remote",
+      "achievements": [
+        "Audit et refactoring complet de bases de code pour production",
+        "Sécurité DevSecOps: correction failles injection SQL, XSS",
+        "Qualité & Patterns: refactorisation code non optimisé"
+      ]
+    },
+    {
+      "title": "Développeur Full-Stack",
+      "company": "Commune Urbaine Fianarantsoa",
+      "duration": "Jan 2023 - Juin 2023",
+      "type": "Stage",
+      "location": "Fianarantsoa",
+      "achievements": [
+        "Conception application web gestion bornes fontaines - Laravel 9 + Vue.js 3",
+        "API RESTful avec authentification JWT",
+        "Optimisation MySQL: réduction latence 65%",
+        "Migration 100% papier vers numérique"
+      ]
+    },
+    {
+      "title": "Développeur Junior",
+      "company": "Media Pixel Fianarantsoa",
+      "duration": "Déc 2021 - Mars 2022",
+      "type": "Stage",
+      "location": "Fianarantsoa",
+      "achievements": [
+        "Développement application gestion commandes impression",
+        "Workflow de commande avec tracking temps réel"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Plateforme Enterprise Java",
+      "tech": "Java | Spring Boot | PostgreSQL | Docker | Kubernetes",
+      "description": "Application backend Java avec microservices, API REST, authentification OAuth2",
+      "impact": "Architecture scalable 10K+ utilisateurs"
+    },
+    {
+      "title": "FlashBot Forex - Trading Algorithmique",
+      "tech": "Python | pandas | React | Docker",
+      "description": "Bot multi-stratégies (RSI, VWAP, Fibonacci) avec backtesting",
+      "impact": "Sharpe ratio 1.2"
+    },
+    {
+      "title": "ML Financial Analytics",
+      "tech": "Python | XGBoost | Plotly | GCP",
+      "description": "Pipeline ETL et modèles prédictifs XGBoost avec dashboard BI",
+      "impact": "-35% temps analyse"
+    },
+    {
+      "title": "SkillSwap Marketplace",
+      "tech": "React | Node.js | PostgreSQL | Stripe",
+      "description": "Marketplace avec module freelance et contrats intelligents",
+      "impact": "1000+ utilisateurs"
+    },
+    {
+      "title": "Plateforme E-learning avec Recommandation ML",
+      "tech": "React | Firebase | Python | scikit-learn",
+      "description": "Système de recommandation personnalisé basé sur l'historique utilisateur"
+    }
+  ],
+  "certifications": {
+    "obtained": [
+      "Machine Learning Specialization - Andrew Ng (Coursera)",
+      "Google Data Analytics Professional Certificate (Coursera)",
+      "Deep Learning Specialization - Andrew Ng (75% - Coursera)",
+      "Docker & Kubernetes Masterclass (Udemy)"
+    ],
+    "in_progress": [
+      "Google Cloud Professional ML Engineer",
+      "Certified Kubernetes Application Developer (CKAD)"
+    ]
+  },
+  "languages": [
+    {"language": "Français", "level": "Courant professionnel", "percentage": 90},
+    {"language": "Anglais", "level": "Technique avancé", "percentage": 85},
+    {"language": "Malagasy", "level": "Langue maternelle", "percentage": 100}
+  ],
+  "availability": {
+    "immediate": true,
+    "type": "CDI/Freelance",
+    "locations": ["Antananarivo", "Remote", "Nosy Be"]
+  },
+  "soft_skills": [
+    "Autonomie & apprentissage rapide",
+    "Résolution problèmes complexes",
+    "Communication technique",
+    "Travail en équipe",
+    "Polyvalence ML → Prod"
+  ],
+  "methodologies": [
+    "Agile/Scrum",
+    "Test-Driven Development",
+    "Documentation technique",
+    "Code review",
+    "CI/CD pipelines"
+  ],
+  "outils": [
+    "Git/GitHub", "VS Code", "PyCharm", "IntelliJ IDEA",
+    "Linux Ubuntu", "Docker", "Kubernetes",
+    "GCP", "AWS", "Postman", "DBeaver", "Jupyter"
+  ]
+}

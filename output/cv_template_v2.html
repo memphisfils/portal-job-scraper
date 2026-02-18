@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CV Paul Fils Rasolo - Développeur Python & Odoo — Backend & Systèmes ERP</title>
+    <style>
+        @page { size: A4; margin: 0; }
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        :root {
+            --primary: #1e293b;
+            --accent: #3b82f6;
+            --accent-light: #60a5fa;
+            --bg: #ffffff;
+            --bg-light: #f8fafc;
+            --text: #334155;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+        }
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+            color: var(--text);
+            background: var(--bg);
+            line-height: 1.3;
+            font-size: 8px;
+            width: 210mm;
+            height: 297mm;
+            overflow: hidden;
+            padding: 0;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, var(--primary) 0%, #0f172a 100%);
+            color: white;
+            padding: 15px 20px;
+        }
+        
+        .header h1 {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 3px;
+            letter-spacing: -0.5px;
+        }
+        
+        .header h2 {
+            font-size: 12px;
+            font-weight: 400;
+            opacity: 0.9;
+            margin-bottom: 8px;
+        }
+        
+        .contact-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            font-size: 7px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 3px;
+        }
+        
+        .contact-item:first-child { margin-left: 0; }
+        
+        .main {
+            display: flex;
+            height: calc(297mm - 55px);
+        }
+        
+        .sidebar {
+            width: 28%;
+            background: var(--bg-light);
+            padding: 8px;
+            border-right: 1px solid var(--border);
+        }
+        
+        .content {
+            width: 72%;
+            padding: 8px 12px;
+        }
+        
+        h3 {
+            font-size: 9px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--accent);
+            margin-bottom: 6px;
+            padding-bottom: 3px;
+            border-bottom: 2px solid var(--accent);
+        }
+        
+        .section { margin-bottom: 8px; }
+        
+        .skill-group {
+            background: white;
+            padding: 5px 6px;
+            margin-bottom: 4px;
+            border-radius: 4px;
+            border-left: 2px solid var(--accent);
+        }
+        
+        .skill-group-title {
+            font-weight: 600;
+            font-size: 8px;
+            color: var(--primary);
+            margin-bottom: 2px;
+        }
+        
+        .skill-group-items {
+            font-size: 7px;
+            color: var(--text-muted);
+        }
+        
+        .cert-badge {
+            display: inline-block;
+            padding: 2px 5px;
+            margin: 1px 3px 1px 0;
+            background: linear-gradient(135deg, rgba(59,130,246,0.1), rgba(6,182,212,0.1));
+            color: var(--accent);
+            border-radius: 10px;
+            font-size: 6px;
+            font-weight: 500;
+        }
+        
+        .lang-item {
+            margin-bottom: 8px;
+        }
+        
+        .lang-name {
+            font-weight: 600;
+            font-size: 9px;
+        }
+        
+        .lang-level {
+            font-size: 8px;
+            color: var(--text-muted);
+        }
+        
+        .lang-bar {
+            height: 3px;
+            background: rgba(59,130,246,0.15);
+            border-radius: 2px;
+            margin-top: 3px;
+            overflow: hidden;
+        }
+        
+        .lang-progress {
+            height: 100%;
+            background: linear-gradient(90deg, var(--accent), var(--accent-light));
+            border-radius: 2px;
+        }
+        
+        .availability {
+            background: linear-gradient(135deg, #10b981, #059669);
+            color: white;
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 9px;
+            font-weight: 600;
+        }
+        
+        .profile-text {
+            font-size: 10px;
+            line-height: 1.6;
+            color: var(--text);
+            margin-bottom: 15px;
+        }
+        
+        .profile-text strong { color: var(--accent); }
+        
+        .exp-item {
+            margin-bottom: 12px;
+            padding-left: 12px;
+            border-left: 2px solid var(--border);
+        }
+        
+        .exp-title {
+            font-weight: 600;
+            font-size: 10px;
+            color: var(--primary);
+        }
+        
+        .exp-subtitle {
+            font-size: 8px;
+            color: var(--text-muted);
+            margin-bottom: 4px;
+        }
+        
+        .exp-subtitle span { margin-right: 8px; }
+        
+        .exp-achievements {
+            padding-left: 12px;
+        }
+        
+        .exp-achievements li {
+            font-size: 8px;
+            color: var(--text);
+            margin-bottom: 3px;
+        }
+        
+        .exp-achievements li::marker { color: var(--accent); }
+        
+        .project-item {
+            background: var(--bg-light);
+            padding: 8px 10px;
+            margin-bottom: 8px;
+            border-radius: 6px;
+        }
+        
+        .project-title {
+            font-weight: 600;
+            font-size: 9px;
+            color: var(--primary);
+        }
+        
+        .project-tech {
+            font-size: 7px;
+            color: var(--accent);
+            font-weight: 500;
+            margin: 3px 0;
+        }
+        
+        .project-impact {
+            font-size: 7px;
+            color: #10b981;
+            font-weight: 600;
+        }
+        
+        .project-desc {
+            font-size: 8px;
+            color: var(--text-muted);
+        }
+        
+        .edu-item {
+            margin-bottom: 10px;
+        }
+        
+        .edu-title {
+            font-weight: 600;
+            font-size: 9px;
+        }
+        
+        .edu-period {
+            font-size: 8px;
+            color: var(--accent);
+        }
+        
+        .edu-school {
+            font-size: 8px;
+            color: var(--text-muted);
+        }
+        
+        .edu-focus {
+            font-size: 7px;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+        
+        .why-me {
+            background: linear-gradient(135deg, rgba(59,130,246,0.08), rgba(6,182,212,0.08));
+            padding: 10px;
+            border-radius: 8px;
+            border-left: 3px solid var(--accent);
+        }
+        
+        .why-me h4 {
+            font-size: 9px;
+            font-weight: 600;
+            color: var(--accent);
+            margin-bottom: 6px;
+        }
+        
+        .why-me ul {
+            padding-left: 12px;
+        }
+        
+        .why-me li {
+            font-size: 8px;
+            color: var(--text);
+            margin-bottom: 3px;
+        }
+        
+        @media print {
+            body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1>PAUL FILS RASOLO</h1>
+        <h2>Développeur Python & Odoo — Backend & Systèmes ERP</h2>
+        <div class="contact-row">
+            <span class="contact-item">Antananarivo, Madagascar</span>
+            <span class="contact-item">filsmemphis@gmail.com</span>
+            <span class="contact-item">+261 34 22 886 81</span>
+            <span class="contact-item">LinkedIn: linkedin.com/in/paul-fils-rasolo</span>
+            <span class="contact-item">GitHub: github.com/memphisfils</span>
+        </div>
+    </header>
+
+    <div class="main">
+        <aside class="sidebar">
+            <section class="section">
+                <h3>Compétences</h3>
+                
+                <div class="skill-group">
+                    <div class="skill-group-title">ML & Data Science</div>
+                    <div class="skill-group-items">Python • XGBoost • pandas</div>
+                </div>
+                
+                <div class="skill-group">
+                    <div class="skill-group-title">Backend & API</div>
+                    <div class="skill-group-items">Python • FastAPI • Flask • Django • PostgreSQL • MySQL • REST API</div>
+                </div>
+                
+                <div class="skill-group">
+                    <div class="skill-group-title">DevOps & Cloud</div>
+                    <div class="skill-group-items">Docker • Git</div>
+                </div>
+                
+                <div class="skill-group">
+                    <div class="skill-group-title">Frontend</div>
+                    <div class="skill-group-items">Vue.js • React</div>
+                </div>
+                
+            </section>
+
+            <section class="section">
+                <h3>Certifications</h3>
+                <div style="margin-bottom: 8px;">
+                    <div style="font-size:7px;font-weight:600;color:#10b981;margin-bottom:4px;">OBTENUES</div>
+                    
+                    <span class="cert-badge">ML Specialization</span>
+                    
+                    <span class="cert-badge">Google Data Analytics</span>
+                    
+                </div>
+                <div>
+                    <div style="font-size:7px;font-weight:600;color:#f59e0b;margin-bottom:4px;">EN COURS</div>
+                    
+                    <span class="cert-badge">Deep Learning</span>
+                    
+                    <span class="cert-badge">Docker & K8s</span>
+                    
+                    <span class="cert-badge">MLOps</span>
+                    
+                </div>
+            </section>
+
+            <section class="section">
+                <h3>Langues</h3>
+                
+                <div class="lang-item">
+                    <div class="lang-name">Français</div>
+                    <div class="lang-level">Courant professionnel</div>
+                    <div class="lang-bar">
+                        <div class="lang-progress" style="width: 90%;"></div>
+                    </div>
+                </div>
+                
+                <div class="lang-item">
+                    <div class="lang-name">Anglais</div>
+                    <div class="lang-level">Technique avancé</div>
+                    <div class="lang-bar">
+                        <div class="lang-progress" style="width: 85%;"></div>
+                    </div>
+                </div>
+                
+                <div class="lang-item">
+                    <div class="lang-name">Malagasy</div>
+                    <div class="lang-level">Langue maternelle</div>
+                    <div class="lang-bar">
+                        <div class="lang-progress" style="width: 100%;"></div>
+                    </div>
+                </div>
+                
+            </section>
+
+            <section class="section">
+                <h3>Disponibilité</h3>
+                <div class="availability">
+                    ✓ IMMÉDIATE<br>
+                    CDI<br>
+                    Antananarivo / Nosy Be
+                </div>
+            </section>
+        </aside>
+
+        <main class="content">
+            <section class="section">
+                <h3>Profil</h3>
+                <p class="profile-text">Développeur Python avec **3+ ans d'expérience** en développement backend, APIs REST et solutions data-driven. Maîtrise de **Python**, **FastAPI**, **Flask** et environnements **Linux**. Autonome, rigoureux et orienté qualité du code.</p>
+            </section>
+
+            <section class="section">
+                <h3>Expérience Professionnelle</h3>
+                
+                <div class="exp-item">
+                    <div class="exp-title">Développeur Full-Stack Python | Freelance</div>
+                    <div class="exp-subtitle">
+                        <span>Mission Consultant</span>
+                        <span>•</span>
+                        <span>Juin 2024 – Présent</span>
+                        <span>•</span><span>Remote</span>
+                    </div>
+                    <ul class="exp-achievements">
+                        
+                        <li>Backend Python : 8+ APIs RESTful FastAPI, authentification JWT, documentation OpenAPI — architecture modulaire</li>
+                        
+                        <li>PostgreSQL : Modélisation complexe, optimisation requêtes (indexing), migrations SQLAlchemy — millions de lignes haute performance</li>
+                        
+                        <li>Business logic : Règles métier complexes, workflows automatisés, validation Pydantic — DDD architecture</li>
+                        
+                        <li>Linux & déploiement : Configuration Ubuntu, Bash, Docker, CI/CD GitHub Actions — disponibilité 99.5%</li>
+                        
+                        <li>Code quality : Tests pytest, code review, documentation, logging structuré — amélioration 80% métriques</li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="exp-item">
+                    <div class="exp-title">Développeur Full-Stack</div>
+                    <div class="exp-subtitle">
+                        <span>Commune Urbaine Fianarantsoa</span>
+                        <span>•</span>
+                        <span>Jan 2023 – Juin 2023</span>
+                        <span>•</span><span>Fianarantsoa</span>
+                    </div>
+                    <ul class="exp-achievements">
+                        
+                        <li>Application complète : Backend Laravel 9 API + frontend Vue.js 3 pour gestion 50+ bornes fontaines</li>
+                        
+                        <li>MySQL : Schéma normalisé, requêtes optimisées, reporting temps réel — réduction latence 65%</li>
+                        
+                        <li>Impact : Migration 100% papier → numérique, réduction 60% temps saisie</li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="exp-item">
+                    <div class="exp-title">Développeur Junior</div>
+                    <div class="exp-subtitle">
+                        <span>Media Pixel Fianarantsoa</span>
+                        <span>•</span>
+                        <span>Déc 2021 – Mars 2022</span>
+                        <span>•</span><span>Fianarantsoa</span>
+                    </div>
+                    <ul class="exp-achievements">
+                        
+                        <li>Application web gestion commandes impression avec workflow tracking statuts temps réel</li>
+                        
+                    </ul>
+                </div>
+                
+            </section>
+
+            <section class="section">
+                <h3>Projets Techniques</h3>
+                
+                <div class="project-item">
+                    <div class="project-title">Pipeline ETL Python — ML Financial Analytics</div>
+                    <div class="project-tech">Python | pandas | PostgreSQL | FastAPI | XGBoost</div>
+                    <div class="project-impact">Impact: -35% temps analyse</div>
+                    <div class="project-desc">Pipeline ETL Python agrégation multi-sources avec PostgreSQL — 5M+ lignes quotidiennes. API FastAPI avec endpoints filtrage, pagination, caching Redis.</div>
+                </div>
+                
+                <div class="project-item">
+                    <div class="project-title">Marketplace Backend — SkillSwap</div>
+                    <div class="project-tech">Node.js | PostgreSQL | Stripe | Docker</div>
+                    <div class="project-impact">Impact: 1000+ utilisateurs</div>
+                    <div class="project-desc">Backend Node.js/Express RESTful pour marketplace — contrats, paiements Stripe, notifications temps réel.</div>
+                </div>
+                
+                <div class="project-item">
+                    <div class="project-title">Bot Trading Algorithmique — FlashBot Forex</div>
+                    <div class="project-tech">Python | pandas | React | SQLite</div>
+                    <div class="project-impact">Impact: Sharpe ratio 1.2</div>
+                    <div class="project-desc">Backend Python multi-stratégies (RSI, VWAP, Fibonacci) avec backtesting 6 mois.</div>
+                </div>
+                
+                <div class="project-item">
+                    <div class="project-title">Système Recommandation ML — e-learning</div>
+                    <div class="project-tech">Python | scikit-learn | Flask | Firebase</div>
+                    
+                    <div class="project-desc">Backend Python avec algorithme recommandation personnalisé (collaborative + content-based).</div>
+                </div>
+                
+            </section>
+
+            <section class="section">
+                <h3>Formation</h3>
+                
+                <div class="edu-item">
+                    <div class="edu-title">Master 2 - Modélisation et Ingénierie Informatique</div>
+                    <div class="edu-period">2025</div>
+                    <div class="edu-school">Université de Fianarantsoa - EMIT</div>
+                    <div class="edu-focus">Focus: Architecture logicielle, Bases de données, Systèmes distribués</div>
+                </div>
+                
+                <div class="edu-item">
+                    <div class="edu-title">Master 1 - Modélisation et Ingénierie Informatique</div>
+                    <div class="edu-period">2024</div>
+                    <div class="edu-school">Université de Fianarantsoa - EMIT</div>
+                    <div class="edu-focus">Focus: Data Engineering, Python avancé, APIs REST</div>
+                </div>
+                
+                <div class="edu-item">
+                    <div class="edu-title">Licence - Développement d'Applications</div>
+                    <div class="edu-period">2023</div>
+                    <div class="edu-school">Université de Fianarantsoa - EMIT</div>
+                    <div class="edu-focus">Focus: Développement web et mobile</div>
+                </div>
+                
+            </section>
+
+            <section class="section">
+                <h3>Pourquoi moi ?</h3>
+                <div class="why-me">
+                    <ul>
+                        
+                        <li>Polyvalence ML Model → Prod</li>
+                        
+                        <li>Autonomie & Apprentissage continu</li>
+                        
+                        <li>Stack moderne (React, K8s, Python)</li>
+                        
+                        <li>Mindset DevOps & CI/CD</li>
+                        
+                    </ul>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
